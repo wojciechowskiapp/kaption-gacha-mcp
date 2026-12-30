@@ -1,4 +1,4 @@
-# Kaption for Claude and Codex
+# Genshin Impact MCP server: Kaption for Claude and Codex
 
 [![Kaption on Glama](https://glama.ai/mcp/servers/wojciechowskiapp/kaption-mcp/badges/score.svg)](https://glama.ai/mcp/servers/wojciechowskiapp/kaption-mcp)
 
@@ -53,7 +53,7 @@ The server's address is `https://api.kaption.one/mcp` (Streamable HTTP). Steps f
 
 All of them only read. Game IDs are `genshin`, `starrail`, `zzz`, `wuwa` and `endfield`.
 
-Writing your own bot, overlay or app? The same data comes as JSON: [Kaption API](https://github.com/wojciechowskiapp/kaption-api), with the reference and ready examples.
+Writing your own bot, overlay or app? The same data comes as JSON: [Genshin Impact API](https://github.com/wojciechowskiapp/genshin-impact-api), with the reference and ready examples.
 
 ## The code
 
