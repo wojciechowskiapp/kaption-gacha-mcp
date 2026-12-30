@@ -51,6 +51,8 @@ The server's address is `https://api.kaption.one/mcp` (Streamable HTTP). Steps f
 
 All of them only read. Game IDs are `genshin`, `starrail`, `zzz`, `wuwa` and `endfield`.
 
+Writing your own bot, overlay or app? The same data comes as JSON: [Kaption API](https://github.com/wojciechowskiapp/kaption-api), with the reference and ready examples.
+
 ## The code
 
 Everything is open source.
