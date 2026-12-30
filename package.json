@@ -1,0 +1,26 @@
+{
+  "name": "kaption-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kaption's MCP server: banners, codes, builds and tier lists for five games",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server/index.ts",
+    "test": "tsc && tsc -p hosted && node --test server/*.test.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.6.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-oauth-provider": "^1.5.0",
+    "@cloudflare/workers-types": "^5.20261227.1",
+    "@types/node": "26.6.12",
+    "hono": "^5.0.7",
+    "typescript": "7.1.2"
+  }
+}

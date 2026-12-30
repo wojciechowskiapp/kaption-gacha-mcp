@@ -53,17 +53,32 @@ All of them only read. Game IDs are `genshin`, `starrail`, `zzz`, `wuwa` and `en
 
 ## The code
 
-[`server/`](./server) is the code of the MCP server itself: the list of tools and the way it answers. It runs at `api.kaption.one`. Sign-in, limits and the database behind it are part of the Kaption website and are not here, so the folder is for reading and does not start on its own. The plugin is in [`plugins/kaption`](./plugins/kaption).
+Everything is open source.
 
-## Discord bots, stream overlays and scripts
+| Folder | What is in it |
+|---|---|
+| [`server/`](./server) | An MCP server you can run yourself. It asks the public API with your key |
+| [`hosted/`](./hosted) | The code behind `api.kaption.one`: the MCP server, the JSON API, sign-in (OAuth), keys and limits |
+| [`plugins/kaption`](./plugins/kaption) | The plugin for Claude and Codex |
 
-The same data is a JSON API: [kaption.one/developers](https://kaption.one/developers/).
+To run your own you need Node 24 and a [free key](https://kaption.one/developers/keys/):
 
-## What it can and cannot do
+```bash
+git clone https://github.com/wojciechowskiapp/kaption-mcp
+cd kaption-mcp && npm install
+claude mcp add kaption-local --env KAPTION_KEY=kpt_your_key -- node "$(pwd)/server/index.ts"
+```
 
-The server only reads what is on kaption.one. It does not see your account in any game, does not redeem codes and changes nothing. Limits: 60 calls a minute and 5,000 a day for an account.
+```mermaid
+flowchart LR
+  A[Claude, Codex, ChatGPT] -->|OAuth or a key| B[api.kaption.one/mcp]
+  D[Your copy of server/] -->|your key| C[api.kaption.one/v1]
+  B --> E[Limits: 60 a minute, 5,000 a day]
+  C --> E
+  E --> F[Game data from kaption.one]
+```
 
-Kaption is not affiliated with HoYoverse, Kuro Games or GRYPHLINE.
+`hosted/` runs on Cloudflare Workers inside the Kaption website, so it does not start on its own. [`hosted/site.ts`](./hosted/site.ts) lists what it takes from the website.
 
 ## Privacy
 
