@@ -1,8 +1,8 @@
 {
-  "name": "kaption-mcp",
-  "version": "1.0.0",
+  "name": "gacha-mcp",
+  "version": "1.1.0",
   "private": true,
-  "description": "Kaption's MCP server: banners, codes, builds and tier lists for five games",
+  "description": "Genshin Impact and gacha MCP server: banners, codes, builds and tier lists for five games",
   "license": "MIT",
   "type": "module",
   "engines": {

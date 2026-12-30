@@ -22,7 +22,7 @@ export function address(op: Operation, { game, slug, ...query }: Args, api = 'ht
 export async function lookup(env: Env, op: Operation, args: Args): Promise<Reply> {
   if (!env.KAPTION_KEY) throw new Told('Set KAPTION_KEY to a key from https://kaption.one/developers/keys/')
   const response = await fetch(address(op, args, env.KAPTION_API), {
-    headers: { Authorization: 'Bearer ' + env.KAPTION_KEY, 'User-Agent': 'kaption-mcp' }, signal: AbortSignal.timeout(10_000),
+    headers: { Authorization: 'Bearer ' + env.KAPTION_KEY, 'User-Agent': 'gacha-mcp' }, signal: AbortSignal.timeout(10_000),
   })
   if (response.status === 400) return bad
   if (response.status === 404) return missing

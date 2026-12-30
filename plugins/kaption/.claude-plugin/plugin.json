@@ -1,13 +1,13 @@
 {
   "name": "kaption",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Codes, banners, builds, tier lists and quests for Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves and Arknights: Endfield",
   "author": {
     "name": "Kaption",
     "url": "https://kaption.one"
   },
   "homepage": "https://kaption.one/developers/mcp/",
-  "repository": "https://github.com/wojciechowskiapp/kaption-mcp",
+  "repository": "https://github.com/wojciechowskiapp/gacha-mcp",
   "license": "MIT",
   "keywords": [
     "genshin-impact",

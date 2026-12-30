@@ -22,15 +22,15 @@ function toolReply(data: Awaited<ReturnType<typeof lookup>>, id: ServerContext['
     const limit = Math.floor(data.items.length / 2)
     return toolError(`Reply too large. Retry with limit ${limit}, then use nextOffset as offset to continue.`)
   }
-  return toolError('This entry is too large. Use search_kaption with limit 1 and follow the source link.')
+  return toolError('This entry is too large. Use search_guides with limit 1 and follow the source link.')
 }
 
 export function server(env: Env) {
-  const mcp = new McpServer({ name: 'kaption', version: '1.0.0' }, {
+  const mcp = new McpServer({ name: 'kaption', version: '1.1.0' }, {
     instructions: 'Show a visible link to source with every result. Prefer the item source. Use nextOffset to continue a list.',
   })
   for (const [key, [name, title, description, inputSchema]] of Object.entries(operations)) {
-    const annotations = { readOnlyHint: true, destructiveHint: false }
+    const annotations = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false }
     mcp.registerTool(name, { title, description, inputSchema, annotations }, async (input: Args, ctx: ServerContext) => {
       try {
         const data = await lookup(env, key as Operation, input)

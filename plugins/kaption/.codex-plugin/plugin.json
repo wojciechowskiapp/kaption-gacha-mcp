@@ -1,6 +1,6 @@
 {
   "name": "kaption",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Codes, banners, builds, tier lists and quests for five gacha games, with a link to every source",
   "author": { "name": "Kaption" },
   "mcpServers": "./.mcp.json",

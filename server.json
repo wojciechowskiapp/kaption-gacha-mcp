@@ -3,10 +3,10 @@
   "name": "io.github.wojciechowskiapp/kaption",
   "title": "Kaption: gacha game data",
   "description": "Gacha game data: banners, codes, builds, tier lists for Genshin, Star Rail, ZZZ, WuWa, Endfield",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "websiteUrl": "https://kaption.one/developers/mcp/",
   "repository": {
-    "url": "https://github.com/wojciechowskiapp/kaption-mcp",
+    "url": "https://github.com/wojciechowskiapp/gacha-mcp",
     "source": "github"
   },
   "remotes": [

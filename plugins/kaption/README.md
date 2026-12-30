@@ -3,7 +3,7 @@
 Ask about banners, redeem codes, character builds, tier lists, pull odds, endgame seasons and quests in Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves and Arknights: Endfield. Every answer comes with a link to the page on [kaption.one](https://kaption.one) it was read from.
 
 ```
-/plugin install kaption --marketplace wojciechowskiapp/kaption-mcp
+/plugin install kaption --marketplace wojciechowskiapp/gacha-mcp
 ```
 
 Then type `/mcp`, choose Kaption and sign in with your Kaption account (Google or Discord). It is free: 60 calls a minute and 5,000 a day.

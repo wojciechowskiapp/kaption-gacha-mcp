@@ -1,6 +1,6 @@
 # Security
 
-Found a way to read somebody else's data, get past the limits or misuse the sign-in? Please [report it privately](https://github.com/wojciechowskiapp/kaption-mcp/security/advisories/new) or write to contact@kaption.one. Don't open a public issue.
+Found a way to read somebody else's data, get past the limits or misuse the sign-in? Please [report it privately](https://github.com/wojciechowskiapp/gacha-mcp/security/advisories/new) or write to contact@kaption.one. Don't open a public issue.
 
 Tell us what you did, what you got and when. Test only with your own account, and stop when you see data that is not yours. We answer within a few days and say when it is fixed.
 
