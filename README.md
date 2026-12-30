@@ -1,14 +1,51 @@
-# Kaption Gacha MCP: a Genshin Impact MCP server for Claude, Codex and ChatGPT
+# Kaption Gacha MCP: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves and Arknights: Endfield
 
 [![Kaption on Glama](https://glama.ai/mcp/servers/wojciechowskiapp/kaption-mcp/badges/score.svg)](https://glama.ai/mcp/servers/wojciechowskiapp/kaption-mcp)
 
-Ask your assistant about Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves and Arknights: Endfield. It looks up banners, redeem codes, character builds, tier lists, banner history, endgame seasons and quests on [Kaption](https://kaption.one) and gives you the page it read.
-
-- "Which Star Rail banner ends first?"
-- "What should I level first on Mavuika?"
-- "I have 80 pulls and 20 pity. What are my chances?"
+Ask Claude, Codex or another assistant about the gacha games you play. It looks up banners, redeem codes, character builds, tier lists and endgame seasons on [Kaption](https://kaption.one) and gives you the page it read.
 
 It is free. You sign in with your Kaption account (Google or Discord) once.
+
+<p>
+  <img src="https://kaption.one/og/bot/banners-genshin.jpg" width="49%" alt="Current Genshin Impact banners with the days they end">
+  <img src="https://kaption.one/og/bot/banners-starrail.jpg" width="49%" alt="Current Honkai: Star Rail banners with the days they end">
+  <img src="https://kaption.one/og/bot/banners-zzz.jpg" width="49%" alt="Current Zenless Zone Zero banners with the days they end">
+  <img src="https://kaption.one/og/bot/banners-wuwa.jpg" width="49%" alt="Current Wuthering Waves banners with the days they end">
+</p>
+
+## What it knows about each game
+
+| | Genshin Impact | Honkai: Star Rail | Zenless Zone Zero | Wuthering Waves | Arknights: Endfield |
+|---|:-:|:-:|:-:|:-:|:-:|
+| Working redeem codes | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Banners, events and resets | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Characters with builds | 130+ | 90+ | 60+ | 60+ | 30+ |
+| Tier list with reasons | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Current endgame season | ✓ | ✓ | ✓ | ✓ | ✓ |
+| News and patch notes | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Pull odds | ✓ | ✓ | ✓ | ✓ | |
+| Past banners | ✓ | | | | |
+| Quest guides | ✓ | | | | |
+
+The endgame modes:
+
+- **Genshin Impact:** Spiral Abyss, Imaginarium Theater, Stygian Onslaught
+- **Honkai: Star Rail:** Memory of Chaos, Pure Fiction, Apocalyptic Shadow, Anomaly Arbitration
+- **Zenless Zone Zero:** Shiyu Defense, Deadly Assault
+- **Wuthering Waves:** Tower of Adversity, Whimpering Wastes, Endstate Matrix
+- **Arknights: Endfield:** Umbral Monument, Echoes of War
+
+Silver Palace and Neverness to Everness are next. For more than 100 other games it can tell you whether they have Polish text.
+
+## What to ask
+
+- "Which Star Rail banner ends first, and who is on it?"
+- "Which Zenless Zone Zero codes still work?"
+- "What should I level first on Mavuika?"
+- "Who are the best supports in Wuthering Waves, and why?"
+- "What does this season of Memory of Chaos favour?"
+- "I have 80 pulls and 20 pity in Genshin. What are my chances?"
+- "What is on in Arknights: Endfield this week?"
 
 ## Claude Code
 
@@ -53,7 +90,7 @@ The server's address is `https://api.kaption.one/mcp` (Streamable HTTP). Steps f
 
 All of them only read. Game IDs are `genshin`, `starrail`, `zzz`, `wuwa` and `endfield`.
 
-Writing your own bot, overlay or app? The same data comes as JSON: [Genshin Impact API](https://github.com/wojciechowskiapp/kaption-gacha-api), with the reference and ready examples.
+Writing your own bot, overlay or app? The same data comes as JSON: [Kaption Gacha API](https://github.com/wojciechowskiapp/kaption-gacha-api), with the reference and ready examples.
 
 ## The code
 
