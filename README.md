@@ -1,4 +1,4 @@
-# Gacha MCP: a Genshin Impact MCP server for Claude, Codex and ChatGPT
+# Kaption Gacha MCP: a Genshin Impact MCP server for Claude, Codex and ChatGPT
 
 [![Kaption on Glama](https://glama.ai/mcp/servers/wojciechowskiapp/kaption-mcp/badges/score.svg)](https://glama.ai/mcp/servers/wojciechowskiapp/kaption-mcp)
 
@@ -13,7 +13,7 @@ It is free. You sign in with your Kaption account (Google or Discord) once.
 ## Claude Code
 
 ```bash
-claude plugin marketplace add wojciechowskiapp/gacha-mcp
+claude plugin marketplace add wojciechowskiapp/kaption-gacha-mcp
 claude plugin install kaption@kaption
 ```
 
@@ -22,7 +22,7 @@ Then type `/mcp`, choose Kaption and sign in.
 ## Codex
 
 ```bash
-codex plugin marketplace add wojciechowskiapp/gacha-mcp
+codex plugin marketplace add wojciechowskiapp/kaption-gacha-mcp
 ```
 
 Open the plugin directory, install Kaption and sign in. To add only the server:
@@ -53,7 +53,7 @@ The server's address is `https://api.kaption.one/mcp` (Streamable HTTP). Steps f
 
 All of them only read. Game IDs are `genshin`, `starrail`, `zzz`, `wuwa` and `endfield`.
 
-Writing your own bot, overlay or app? The same data comes as JSON: [Genshin Impact API](https://github.com/wojciechowskiapp/genshin-impact-api), with the reference and ready examples.
+Writing your own bot, overlay or app? The same data comes as JSON: [Genshin Impact API](https://github.com/wojciechowskiapp/kaption-gacha-api), with the reference and ready examples.
 
 ## The code
 
@@ -68,8 +68,8 @@ Everything is open source.
 To run your own you need Node 24 and a [free key](https://kaption.one/developers/keys/):
 
 ```bash
-git clone https://github.com/wojciechowskiapp/gacha-mcp
-cd gacha-mcp && npm install
+git clone https://github.com/wojciechowskiapp/kaption-gacha-mcp
+cd kaption-gacha-mcp && npm install
 claude mcp add kaption-local --env KAPTION_KEY=kpt_your_key -- node "$(pwd)/server/index.ts"
 ```
 
@@ -88,7 +88,7 @@ flowchart LR
 
 The server gets the question your assistant asks the tool, for example a character's name, and counts the call against your limit. It never gets the rest of your conversation. Details: [kaption.one/privacy](https://kaption.one/privacy/).
 
-Found a problem? [Open an issue](https://github.com/wojciechowskiapp/gacha-mcp/issues). For anything about security use a [private report](https://github.com/wojciechowskiapp/gacha-mcp/security/advisories/new).
+Found a problem? [Open an issue](https://github.com/wojciechowskiapp/kaption-gacha-mcp/issues). For anything about security use a [private report](https://github.com/wojciechowskiapp/kaption-gacha-mcp/security/advisories/new).
 
 ## Licence
 
