@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.wojciechowskiapp/kaption",
+  "title": "Kaption",
+  "description": "Codes, banners, builds, tier lists and quests for Genshin, Star Rail, ZZZ, WuWa and Endfield",
+  "version": "1.0.0",
+  "websiteUrl": "https://kaption.one/developers/mcp/",
+  "repository": {
+    "url": "https://github.com/wojciechowskiapp/kaption-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.kaption.one/mcp"
+    }
+  ]
+}

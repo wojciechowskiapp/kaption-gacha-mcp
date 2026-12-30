@@ -1,0 +1,22 @@
+{
+  "name": "kaption",
+  "version": "1.0.0",
+  "description": "Codes, banners, builds, tier lists and quests for Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves and Arknights: Endfield",
+  "author": {
+    "name": "Kaption",
+    "url": "https://kaption.one"
+  },
+  "homepage": "https://kaption.one/developers/mcp/",
+  "repository": "https://github.com/wojciechowskiapp/kaption-mcp",
+  "license": "MIT",
+  "keywords": [
+    "genshin-impact",
+    "honkai-star-rail",
+    "zenless-zone-zero",
+    "wuthering-waves",
+    "arknights-endfield",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://kaption.one/privacy/",
+  "icon": ".claude-plugin/icon.png"
+}

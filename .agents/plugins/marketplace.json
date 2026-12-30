@@ -1,0 +1,11 @@
+{
+  "name": "kaption",
+  "plugins": [
+    {
+      "name": "kaption",
+      "source": { "source": "local", "path": "./plugins/kaption" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Entertainment"
+    }
+  ]
+}

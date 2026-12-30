@@ -1,0 +1,12 @@
+{
+  "name": "kaption",
+  "description": "Codes, banners, builds and tier lists for Genshin, Star Rail, ZZZ, WuWa and Endfield",
+  "owner": { "name": "Kaption", "url": "https://kaption.one" },
+  "plugins": [
+    {
+      "name": "kaption",
+      "source": "./plugins/kaption",
+      "description": "Ask about banners, codes, builds, tier lists and quests in five games, with a link to every source"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "kaption": { "type": "http", "url": "https://api.kaption.one/mcp" }
+  }
+}
