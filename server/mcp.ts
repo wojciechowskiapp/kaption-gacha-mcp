@@ -2,6 +2,7 @@
 import { McpServer, type ServerContext } from '@modelcontextprotocol/server'
 import { bad, lookup, missing, Told, type Env } from './kaption.ts'
 import { operations, type Args, type Operation } from './tools.ts'
+import pack from '../package.json' with { type: 'json' }
 
 const MAX_REPLY = 64 * 1024
 // The larger SDK envelope adds 108 bytes of MCP metadata plus JSON-RPC framing. Count the variable ID separately.
@@ -26,7 +27,7 @@ function toolReply(data: Awaited<ReturnType<typeof lookup>>, id: ServerContext['
 }
 
 export function server(env: Env) {
-  const mcp = new McpServer({ name: 'kaption', version: '1.1.0' }, {
+  const mcp = new McpServer({ name: 'kaption', version: pack.version }, {
     instructions: 'Show a visible link to source with every result. Prefer the item source. Use nextOffset to continue a list.',
   })
   for (const [key, [name, title, description, inputSchema]] of Object.entries(operations)) {

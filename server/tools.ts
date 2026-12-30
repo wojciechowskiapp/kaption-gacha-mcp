@@ -4,7 +4,7 @@ import { z } from 'zod'
 export const game = z.enum(['genshin', 'starrail', 'zzz', 'wuwa', 'endfield']).describe(
   'Game ID: genshin (Genshin Impact), starrail (Honkai: Star Rail), zzz (Zenless Zone Zero), wuwa (Wuthering Waves), endfield (Arknights: Endfield)')
 const pages = {
-  limit: z.number().int().min(1).max(100).optional().describe('How many rows to return, 50 when left out'),
+  limit: z.number().int().min(1).max(100).optional().describe('How many rows to return, 50 when left out. The answer has items, their total and, when there are more, nextOffset'),
   offset: z.number().int().min(0).optional().describe('Rows to skip. Send nextOffset from the last answer to read on'),
 }
 const term = z.string().trim().min(1).max(100)
