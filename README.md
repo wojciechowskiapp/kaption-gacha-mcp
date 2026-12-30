@@ -1,5 +1,7 @@
 # Kaption for Claude and Codex
 
+[![Kaption on Glama](https://glama.ai/mcp/servers/wojciechowskiapp/kaption-mcp/badges/score.svg)](https://glama.ai/mcp/servers/wojciechowskiapp/kaption-mcp)
+
 Ask your assistant about Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves and Arknights: Endfield. It looks up banners, redeem codes, character builds, tier lists, banner history, endgame seasons and quests on [Kaption](https://kaption.one) and gives you the page it read.
 
 - "Which Star Rail banner ends first?"
