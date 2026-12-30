@@ -1,6 +1,6 @@
 # Kaption Gacha MCP: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves and Arknights: Endfield
 
-[![Kaption on Glama](https://glama.ai/mcp/servers/wojciechowskiapp/kaption-mcp/badges/score.svg)](https://glama.ai/mcp/servers/wojciechowskiapp/kaption-mcp)
+[![Kaption on Glama](https://glama.ai/mcp/servers/wojciechowskiapp/kaption-gacha-mcp/badges/score.svg)](https://glama.ai/mcp/servers/wojciechowskiapp/kaption-gacha-mcp)
 
 Ask Claude, Codex or another assistant about the gacha games you play. It looks up banners, redeem codes, character builds, tier lists and endgame seasons on [Kaption](https://kaption.one) and gives you the page it read.
 
@@ -68,6 +68,13 @@ Open the plugin directory, install Kaption and sign in. To add only the server:
 codex mcp add kaption --url https://api.kaption.one/mcp
 codex mcp login kaption
 ```
+
+## ChatGPT
+
+1. Open [Plugins](https://chatgpt.com/plugins), press **Add** and choose the custom MCP server.
+2. Name it Kaption and paste `https://api.kaption.one/mcp` as the server address. Leave OAuth as the sign-in.
+3. Tick the notice, create the plugin, connect it and sign in to Kaption.
+4. In a new chat type `@Kaption` and ask your question.
 
 ## Claude on the web and desktop, VS Code and other clients
 
