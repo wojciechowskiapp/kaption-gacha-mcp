@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.wojciechowskiapp/kaption",
   "title": "Kaption Gacha MCP",
-  "description": "Gacha game data: banners, codes, builds, tier lists for Genshin, Star Rail, ZZZ, WuWa, Endfield",
-  "version": "1.1.3",
+  "description": "Banners, codes, builds, tier lists: Genshin, Star Rail, ZZZ, WuWa, Endfield, Silver Palace, NTE",
+  "version": "1.1.4",
   "websiteUrl": "https://kaption.one/developers/mcp/",
   "repository": {
     "url": "https://github.com/wojciechowskiapp/kaption-gacha-mcp",

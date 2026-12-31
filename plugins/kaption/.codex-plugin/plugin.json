@@ -1,14 +1,14 @@
 {
   "name": "kaption",
-  "version": "1.0.2",
-  "description": "Codes, banners, builds, tier lists and quests for five gacha games, with a link to every source",
+  "version": "1.0.3",
+  "description": "Codes, banners, builds, tier lists and quests for seven gacha games, with a link to every source",
   "author": { "name": "Kaption" },
   "mcpServers": "./.mcp.json",
   "skills": "./skills/",
   "interface": {
     "displayName": "Kaption",
     "shortDescription": "Banners, codes and builds",
-    "longDescription": "Ask about banners, redeem codes, character builds, tier lists, endgame seasons and quests in Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves and Arknights: Endfield.",
+    "longDescription": "Ask about banners, redeem codes, character builds, tier lists, endgame seasons and quests in Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves, Arknights: Endfield, Silver Palace and Neverness to Everness.",
     "developerName": "Kaption",
     "category": "Entertainment",
     "websiteURL": "https://kaption.one/developers/mcp/"

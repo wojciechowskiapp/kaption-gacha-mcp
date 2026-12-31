@@ -1,4 +1,4 @@
-# Kaption Gacha MCP: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves and Arknights: Endfield
+# Kaption Gacha MCP: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves, Arknights: Endfield, Silver Palace and Neverness to Everness
 
 [![Kaption on Glama](https://glama.ai/mcp/servers/wojciechowskiapp/kaption-gacha-mcp/badges/score.svg)](https://glama.ai/mcp/servers/wojciechowskiapp/kaption-gacha-mcp)
 
@@ -15,17 +15,17 @@ It is free. You sign in with your Kaption account (Google or Discord) once.
 
 ## What it knows about each game
 
-| | Genshin Impact | Honkai: Star Rail | Zenless Zone Zero | Wuthering Waves | Arknights: Endfield |
-|---|:-:|:-:|:-:|:-:|:-:|
-| Working redeem codes | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Banners, events and resets | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Characters with builds | 130+ | 90+ | 60+ | 60+ | 30+ |
-| Tier list with reasons | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Current endgame season | ✓ | ✓ | ✓ | ✓ | ✓ |
-| News and patch notes | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Pull odds | ✓ | ✓ | ✓ | ✓ | |
-| Past banners | ✓ | | | | |
-| Quest guides | ✓ | | | | |
+| | Genshin | Star Rail | ZZZ | WuWa | Endfield | Silver Palace | NTE |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Working redeem codes | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Characters with builds | 130+ | 90+ | 60+ | 60+ | 30+ | 19 | |
+| Tier list with reasons | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | |
+| Current endgame season | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | |
+| Banners and events | ✓ | ✓ | ✓ | ✓ | ✓ | | |
+| News and patch notes | ✓ | ✓ | ✓ | ✓ | ✓ | | |
+| Pull odds | ✓ | ✓ | ✓ | ✓ | | | |
+| Past banners | ✓ | | | | | | |
+| Quest guides | ✓ | | | | | | |
 
 The endgame modes:
 
@@ -34,8 +34,9 @@ The endgame modes:
 - **Zenless Zone Zero:** Shiyu Defense, Deadly Assault
 - **Wuthering Waves:** Tower of Adversity, Whimpering Wastes, Endstate Matrix
 - **Arknights: Endfield:** Umbral Monument, Echoes of War
+- **Silver Palace:** Brainstorm
 
-Silver Palace and Neverness to Everness are next. For more than 100 other games it can tell you whether they have Polish text.
+For more than 100 other games it can tell you whether they have Polish text.
 
 ## What to ask
 
@@ -46,6 +47,9 @@ Silver Palace and Neverness to Everness are next. For more than 100 other games 
 - "What does this season of Memory of Chaos favour?"
 - "I have 80 pulls and 20 pity in Genshin. What are my chances?"
 - "What is on in Arknights: Endfield this week?"
+- "Which Neverness to Everness codes work now?"
+
+In ChatGPT the answer about banners, codes, builds, tier lists and pull odds comes with a card: the characters, the time left and a button for every code.
 
 ## Claude Code
 
@@ -95,7 +99,7 @@ The server's address is `https://api.kaption.one/mcp` (Streamable HTTP). Steps f
 | `find_polish_games` | Whether a game has Polish text |
 | `search_guides`, `list_games` | Everything else on the site |
 
-All of them only read. Game IDs are `genshin`, `starrail`, `zzz`, `wuwa` and `endfield`.
+All of them only read. Game IDs are `genshin`, `starrail`, `zzz`, `wuwa`, `endfield`, `silverpalace` and `nte`.
 
 Writing your own bot, overlay or app? The same data comes as JSON: [Kaption Gacha API](https://github.com/wojciechowskiapp/kaption-gacha-api), with the reference and ready examples.
 
